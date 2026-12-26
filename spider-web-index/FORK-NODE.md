@@ -7,5 +7,6 @@
 - Upstream source (reference only): `wp-erp/employee-switching`
 - PR target: this repository's own `master` branch only.
 - Upstream PR: **NOT OPENED**.
-- Scope: documentation-only lineage record; no runtime integration or deployment claim.
+- Upstream license: GPL-2.0, verified from upstream LICENSE: https://github.com/wp-erp/employee-switching/blob/master/LICENSE.
+- Scope: documentation-only lineage record; no source code or original README changed.
 - State at creation: OPEN / UNMERGED.
